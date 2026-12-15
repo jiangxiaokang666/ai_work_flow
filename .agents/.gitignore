@@ -1,0 +1,14 @@
+# 缓存与临时产物
+__pycache__/
+*.pyc
+.cache/
+
+# 本机路径配置：每台机器各配各的，只留模板入库
+local/*
+!local/example.md
+
+# 编辑器与操作系统噪声
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

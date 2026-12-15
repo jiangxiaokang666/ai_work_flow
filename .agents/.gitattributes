@@ -1,0 +1,4 @@
+# 文本文件统一用 LF，检出也不换行
+* text=auto eol=lf
+
+*.pyc binary
