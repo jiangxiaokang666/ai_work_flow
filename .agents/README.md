@@ -35,7 +35,7 @@ skill 正文只写能力，不写具体工具名；两边的对应关系记在�
 | 能力 | OpenCode | Codex |
 | --- | --- | --- |
 | 常驻入口 | 根 `AGENTS.md`，自动加载 | 根 `AGENTS.md`，自动加载 |
-| 技能发现 | `.agents/skills` 自动发现 | 需显式 `codex plugin marketplace add <路径>` |
+| 技能发现 | `.agents/skills` 自动发现 | [自动发现](https://developers.openai.com/codex/skills/)从当前工作目录到仓库根目录各级的 `.agents/skills/` |
 | 技能调用 | `@<技能名>` | `$<技能名>` 或输入 `@` 选择 |
 
 ## 自检
